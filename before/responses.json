@@ -1,0 +1,26 @@
+[
+  {
+    "file": "reply-1.wav",
+    "text": "七加五等于十二。",
+    "status": "completed",
+    "sample_rate": 24000,
+    "chunk_bytes": [
+      13440,
+      48000,
+      34560
+    ]
+  },
+  {
+    "file": "reply-2.wav",
+    "text": "好的，我马上回答你",
+    "status": "completed",
+    "sample_rate": 24000,
+    "chunk_bytes": [
+      13440,
+      48000,
+      48000,
+      48000,
+      19200
+    ]
+  }
+]
